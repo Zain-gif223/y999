@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="robots" content="index, follow">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>Y999 Game – Download Y 999 Game APK for Android, Play &amp; Earn in Pakistan</title>
+<meta name="description" content="Y999 Game is Pakistan's popular real-money gaming app with 200+ games — Teen Patti, Rummy, Poker, slots, Aviator and cricket betting. Download the y999 game APK, deposit from Rs 100 via JazzCash and Easypaisa, and play the y 999 game on Android or iOS browser." />
+<meta name="keywords" content="y999, y999 game, y 999 game, y999 game download, y999 apk" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#060907;
+    --bg-2:#0a120c;
+    --panel:#0e1a10;
+    --panel-2:#122216;
+    --line:#1e3a24;
+    --green:#22c55e;
+    --green-deep:#16a34a;
+    --lime:#a3e635;
+    --mint:#d9fbe4;
+    --ink:#eef7f0;
+    --muted:#a7bfa9;
+    --gold:#f5c451;
+    --radius:14px;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Archivo", system-ui, sans-serif;
+    font-size:17px;
+    line-height:1.7;
+  }
+  h1,h2,h3{ font-family:"Bricolage Grotesque","Archivo",sans-serif; line-height:1.15; margin:0; letter-spacing:-0.01em; }
+  p{ margin:0 0 1em; }
+  a{ color:var(--lime); }
+  .wrap{ max-width:1120px; margin:0 auto; padding:0 20px; }
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky; top:0; z-index:50;
+    background:rgba(6,9,7,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-in{ display:flex; align-items:center; gap:18px; min-height:60px; flex-wrap:wrap; padding-top:6px; padding-bottom:6px; }
+  .brand{ font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:24px; color:var(--ink); text-decoration:none; letter-spacing:.01em; }
+  .brand b{ color:var(--green); font-weight:800; }
+  .brand span{ display:block; font-family:"Archivo",sans-serif; font-weight:500; font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); }
+  nav.main{ margin-left:auto; display:flex; gap:4px; flex-wrap:wrap; }
+  nav.main a{
+    color:var(--mint); text-decoration:none; font-weight:600; font-size:15px;
+    padding:9px 12px; border-radius:9px; min-height:38px; display:inline-flex; align-items:center;
+  }
+  nav.main a:hover{ background:var(--panel-2); color:#fff; }
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:
+      radial-gradient(720px 340px at 85% -60px, rgba(34,197,94,.28), transparent 60%),
+      radial-gradient(560px 300px at 8% 110%, rgba(163,230,53,.12), transparent 60%),
+      linear-gradient(180deg, var(--bg-2), var(--bg));
+    border-bottom:1px solid var(--line);
+    padding:56px 0 46px;
+  }
+  .hero-grid{ display:grid; grid-template-columns:1.25fr .75fr; gap:36px; align-items:center; }
+  .hero-tag{
+    display:inline-block; font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--lime); border:1px solid var(--line); background:var(--panel);
+    padding:7px 14px; border-radius:999px; margin-bottom:18px;
+  }
+  .hero h1{ font-size:clamp(38px, 6vw, 58px); font-weight:800; margin-bottom:16px; }
+  .hero h1 em{ font-style:normal; color:var(--green); }
+  .hero .lead{ font-size:19px; color:var(--mint); max-width:56ch; }
+  .hero-cta{ display:flex; gap:12px; flex-wrap:wrap; margin-top:24px; }
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    min-height:50px; padding:12px 24px; border-radius:11px;
+    font-weight:700; font-size:16px; text-decoration:none; cursor:pointer; border:1px solid transparent;
+    font-family:"Archivo",sans-serif;
+  }
+  .btn-green{ background:var(--green); color:#04140a; }
+  .btn-green:hover{ background:#2fdd6d; }
+  .btn-ghost{ background:transparent; color:var(--mint); border-color:var(--line); }
+  .btn-ghost:hover{ background:var(--panel-2); }
+  .hero-note{ margin-top:16px; font-size:14px; color:var(--muted); }
+
+  /* phone mock */
+  .phone{
+    justify-self:center; width:min(270px, 78vw); aspect-ratio:9/18.6;
+    background:#0b1510; border:2px solid #26502f; border-radius:34px;
+    padding:14px 12px; box-shadow:0 24px 60px rgba(0,0,0,.55), 0 0 0 6px #05080a;
+    display:flex; flex-direction:column; gap:10px;
+  }
+  .phone .notch{ width:86px; height:8px; border-radius:99px; background:#1d3322; margin:2px auto 6px; }
+  .phone .p-head{ display:flex; justify-content:space-between; align-items:center; font-size:12px; color:var(--muted); padding:0 4px; }
+  .phone .p-head b{ color:var(--green); font-size:15px; font-family:"Bricolage Grotesque",sans-serif; }
+  .phone .p-bal{ background:linear-gradient(135deg,#14532d,#166534); border-radius:14px; padding:12px 14px; }
+  .phone .p-bal small{ display:block; font-size:11px; color:#bbf7d0; letter-spacing:.08em; text-transform:uppercase; }
+  .phone .p-bal strong{ font-size:22px; color:#fff; font-family:"Bricolage Grotesque",sans-serif; }
+  .phone .p-grid{ display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+  .phone .tile{ border-radius:12px; padding:12px 10px; font-size:12.5px; font-weight:700; color:#eafff1; min-height:64px; display:flex; align-items:flex-end; }
+  .t1{ background:linear-gradient(135deg,#7c2d12,#b45309); }
+  .t2{ background:linear-gradient(135deg,#1e3a8a,#2563eb); }
+  .t3{ background:linear-gradient(135deg,#581c87,#9333ea); }
+  .t4{ background:linear-gradient(135deg,#7f1d1d,#dc2626); }
+  .phone .p-btn{ margin-top:auto; background:var(--green); color:#04140a; text-align:center; font-weight:800; border-radius:11px; padding:11px; font-size:14px; }
+
+  /* stats */
+  .stats{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:44px; }
+  .stat{ background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:18px; }
+  .stat strong{ display:block; font-family:"Bricolage Grotesque",sans-serif; font-size:27px; color:var(--green); line-height:1.1; }
+  .stat span{ font-size:14px; color:var(--muted); }
+
+  /* ---------- sections ---------- */
+  section.block{ padding:52px 0 8px; }
+  .sec-head{ max-width:70ch; margin-bottom:22px; }
+  .sec-head h2{ font-size:clamp(28px,4vw,38px); font-weight:800; margin-bottom:10px; }
+  .sec-head h2 .n{ color:var(--green); }
+  .sec-head p{ color:var(--muted); font-size:17.5px; }
+  .card{ background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:26px; }
+  .prose p{ color:#dcefe0; }
+  .prose p strong, .prose li strong{ color:#fff; }
+
+  /* quick info table */
+  .qi{ width:100%; border-collapse:collapse; overflow:hidden; border-radius:var(--radius); }
+  .qi th,.qi td{ text-align:left; padding:14px 18px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .qi th{ width:34%; background:var(--panel-2); color:var(--lime); font-weight:700; font-size:15px; }
+  .qi td{ background:var(--panel); color:var(--mint); }
+  .qi tr:last-child th,.qi tr:last-child td{ border-bottom:none; }
+
+  /* features */
+  .feat-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  .feat{ background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:22px; }
+  .feat .ic{ width:46px; height:46px; border-radius:12px; background:var(--panel-2); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; margin-bottom:14px; }
+  .feat h3{ font-size:19px; margin-bottom:8px; }
+  .feat p{ font-size:15.5px; color:var(--muted); margin:0; }
+
+  /* games */
+  .game-cats{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .gcat{ background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:24px; }
+  .gcat h3{ font-size:21px; margin-bottom:6px; }
+  .gcat h3 span{ color:var(--green); }
+  .gcat p{ font-size:15.5px; color:var(--muted); }
+  .chips{ display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  .chip{ font-size:13.5px; font-weight:600; background:var(--panel-2); border:1px solid var(--line); color:var(--mint); padding:7px 12px; border-radius:999px; }
+
+  /* steps */
+  .steps{ display:grid; gap:12px; counter-reset:step; }
+  .step{ display:flex; gap:18px; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:20px 22px; }
+  .step .num{
+    flex:0 0 auto; width:44px; height:44px; border-radius:50%;
+    background:var(--green); color:#04140a; font-family:"Bricolage Grotesque",sans-serif;
+    font-weight:800; font-size:19px; display:flex; align-items:center; justify-content:center;
+  }
+  .step h3{ font-size:18.5px; margin-bottom:4px; }
+  .step p{ margin:0; font-size:15.5px; color:var(--muted); }
+
+  .two-col{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+
+  /* pros cons */
+  .pc h3{ font-size:20px; margin-bottom:12px; }
+  .pc ul{ margin:0; padding:0; list-style:none; display:grid; gap:9px; }
+  .pc li{ padding-left:28px; position:relative; font-size:15.5px; color:var(--mint); }
+  .pc li::before{ position:absolute; left:0; top:0; font-weight:800; }
+  .pros li::before{ content:"+"; color:var(--green); }
+  .cons li::before{ content:"–"; color:var(--gold); }
+
+  /* faq */
+  details.faq{ background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); margin-bottom:10px; }
+  details.faq summary{
+    cursor:pointer; padding:18px 22px; font-weight:700; font-size:17px; color:#fff;
+    list-style:none; display:flex; justify-content:space-between; align-items:center; gap:14px; min-height:56px;
+  }
+  details.faq summary::-webkit-details-marker{ display:none; }
+  details.faq summary::after{ content:"+"; color:var(--green); font-size:24px; font-weight:800; flex:0 0 auto; }
+  details.faq[open ] summary::after{ content:"−"; }
+  details.faq .a{ padding:0 22px 20px; color:var(--muted); font-size:15.5px; }
+  details.faq .a p{ margin:0; }
+
+  .warn{
+    border:1px solid #57451a; background:#1c1708; border-radius:var(--radius); padding:22px 24px;
+  }
+  .warn h3{ color:var(--gold); font-size:19px; margin-bottom:8px; }
+  .warn p{ color:#e8dcbb; font-size:15.5px; margin:0; }
+
+  /* code section */
+  .code-sec{ background:var(--bg-2); border-top:1px solid var(--line); margin-top:56px; padding:48px 0 56px; }
+  .code-sec h2{ font-size:clamp(26px,3.6vw,34px); margin-bottom:10px; }
+  .code-sec p{ color:var(--muted); max-width:68ch; }
+  .code-actions{ display:flex; gap:12px; flex-wrap:wrap; margin-top:20px; }
+  .code-status{ margin-top:14px; font-size:14.5px; color:var(--lime); min-height:22px; }
+
+  footer{ border-top:1px solid var(--line); padding:30px 0 40px; }
+  footer p{ color:var(--muted); font-size:14px; margin:0 0 6px; }
+
+  @media (max-width:900px){
+    .hero-grid{ grid-template-columns:1fr; }
+    .phone{ order:-1; }
+    .feat-grid{ grid-template-columns:1fr 1fr; }
+    .stats{ grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width:620px){
+    body{ font-size:16px; }
+    .feat-grid,.game-cats,.two-col{ grid-template-columns:1fr; }
+    .qi th,.qi td{ display:block; width:100%; }
+    .qi th{ border-bottom:none; padding-bottom:4px; }
+    .qi td{ padding-top:0; }
+    .step{ flex-direction:column; gap:10px; }
+    nav.main{ margin-left:0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top">Y<b>999</b><span>Game · Pakistan</span></a>
+    <nav class="main" aria-label="Page sections">
+      <a href="#games">Games</a>
+      <a href="#download">Download</a>
+      <a href="#payments">Payments</a>
+      <a href="#bonus">Bonuses</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-tag">Pakistan · Android APK · Real-Money Gaming</span>
+          <h1>Y999 Game — Play 200+ Games &amp; <em>Earn Real Cash</em> in Pakistan</h1>
+          <p class="lead">The <strong>y999 game</strong> is one of the most talked-about real-money gaming apps in Pakistan right now. From Teen Patti and Rummy tables to 90+ slot machines, the Aviator crash game and live cricket betting, the <strong>y 999 game</strong> packs a full casino into a single Android app — with deposits starting from just Rs 100 through JazzCash and Easypaisa.</p>
+          <div class="hero-cta">
+            <a class="btn btn-green" href="#download">Download the App</a>
+            <a class="btn btn-ghost" href="#games">Browse 200+ Games</a>
+          </div>
+          <p class="hero-note">Free to download · No Google Play listing — official APK install · 18+ only, play responsibly</p>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="notch"></div>
+          <div class="p-head"><b>Y999</b><span>Wallet · PKR</span></div>
+          <div class="p-bal"><small>Balance</small><strong>Rs 2,450</strong></div>
+          <div class="p-grid">
+            <div class="tile t1">Teen Patti</div>
+            <div class="tile t2">Aviator</div>
+            <div class="tile t3">Slots</div>
+            <div class="tile t4">Dragon Tiger</div>
+          </div>
+          <div class="p-btn">Play Now</div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><strong>200+</strong><span>Games in one app — cards, slots, crash, fishing &amp; sports</span></div>
+        <div class="stat"><strong>Rs 100</strong><span>Minimum deposit to start playing with real money</span></div>
+        <div class="stat"><strong>2</strong><span>Local payment methods — JazzCash and Easypaisa</span></div>
+        <div class="stat"><strong>24/7</strong><span>Tables, slots and betting markets open around the clock</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= QUICK INFO ================= -->
+  <section class="block" id="info">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="n">01 ·</span> Y999 Game at a Glance</h2>
+        <p>The essential facts about the app before you install it — platform, games, payments and limits, all in one table.</p>
+      </div>
+      <table class="qi">
+        <tr><th>App Name</th><td>Y999 Game (also searched as y 999 game)</td></tr>
+        <tr><th>Category</th><td>Real-money casino, card games, slots and sports betting</td></tr>
+        <tr><th>Platform</th><td>Android (APK install) · iPhone and iPad via mobile browser</td></tr>
+        <tr><th>Available On</th><td>Not listed on Google Play — installed from the official APK file</td></tr>
+        <tr><th>Total Games</th><td>200+ titles, including 90+ slot machines</td></tr>
+        <tr><th>Popular Games</th><td>Teen Patti, Rummy, Poker, Andar Bahar, Dragon Tiger, Aviator, Fortune Gems, fishing games, cricket betting</td></tr>
+        <tr><th>Minimum Deposit</th><td>Rs 100</td></tr>
+        <tr><th>Payment Methods</th><td>JazzCash and Easypaisa</td></tr>
+        <tr><th>Currency</th><td>Pakistani Rupee (PKR)</td></tr>
+        <tr><th>Age Requirement</th><td>18+ only — real-money play involves financial risk</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= WHAT IS ================= -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="n">02 ·</span> What Is the Y999 Game?</h2>
+      </div>
+      <div class="card prose">
+        <p><strong>Y999</strong> is a real-money gaming platform built for Pakistani players. Instead of visiting separate websites for cards, slots and sports, the y999 game brings everything into one Android application: you register with your mobile number, deposit Pakistani rupees through JazzCash or Easypaisa, choose a game, and any winnings land back in your in-app wallet, ready to withdraw to the same mobile accounts.</p>
+        <p>The app has grown quickly because it focuses on the games Pakistani players already know and love. Card rooms run <strong>Teen Patti, Rummy, Poker and Andar Bahar</strong> around the clock, quick-round games like <strong>Dragon Tiger</strong> finish in under a minute, and the slot library — more than 90 titles including Fortune Gems, Fortune Tiger and Fortune Rabbit — gives casual players something simple to spin between card sessions. Add the Aviator crash game, arcade-style fishing games and a cricket betting section that follows PSL, IPL and international matches, and it is easy to see why searches for the y 999 game keep climbing every month.</p>
+        <p>Because the app involves real-money play, it is <strong>not distributed through Google Play</strong>. Android users install it from an APK file, while iPhone users play the same platform through their mobile browser without installing anything. This guide walks you through everything step by step: how to download and install the app safely, how to register, how deposits and withdrawals work, which bonuses to look for, and how to protect your money and your account while you play.</p>
+        <p>One honest note before you start: every game on the platform is a game of chance mixed with varying amounts of skill, and the house always keeps an edge. Treat the y999 game as entertainment that can pay out — never as a guaranteed income source — and only ever play with money you can afford to lose.</p>
+      </div>
+    </div>
+  </section>
+  <!-- ================= FEATURES ================= -->
+  <section class="block" id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="n">03 ·</span> Why Players Choose Y999</h2>
+        <p>Plenty of earning apps make big promises. Here is what actually makes the y999 game stand out for Pakistani players — and why it keeps its user base coming back.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/></svg></div>
+          <h3>200+ Games, One Wallet</h3>
+          <p>Cards, slots, crash, fishing and sports betting all run on a single balance. Win at Teen Patti in the morning and your money is ready for an Aviator session at night — no transfers, no separate accounts.</p>
+        </div>
+        <div class="feat">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+          <h3>Start with Just Rs 100</h3>
+          <p>The low minimum deposit is the biggest reason new players try the y 999 game first. A single Rs 100 top-up is enough to test real tables and slots without risking a large amount on day one.</p>
+        </div>
+        <div class="feat">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+          <h3>JazzCash &amp; Easypaisa Built In</h3>
+          <p>No bank card, no crypto, no foreign payment gateway. Deposits and withdrawals run through the two mobile wallets almost every Pakistani already uses, so cashing in and out feels familiar from the first minute.</p>
+        </div>
+        <div class="feat">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
+          <h3>Fast Rounds, Fast Results</h3>
+          <p>Dragon Tiger rounds end in seconds, slots spin instantly and Aviator cash-outs happen in real time. The app is built for short sessions — a few quick games on a break, not hours in front of a screen.</p>
+        </div>
+        <div class="feat">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Account Security Controls</h3>
+          <p>Your account is tied to your own mobile number with password protection, and withdrawals only go to payment accounts in your name — a simple rule that blocks most common account-takeover attempts.</p>
+        </div>
+        <div class="feat">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <h3>Live Tables, Day and Night</h3>
+          <p>Card rooms and betting markets on the y999 game run 24/7. Whether it is a lunch-break slot session or a late-night PSL match, there is always a table open and a market live.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GAMES ================= -->
+  <section class="block" id="games">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="n">04 ·</span> Games Inside the Y999 Game App</h2>
+        <p>More than 200 titles sit inside the app, grouped into five families. Here is what each one offers, and which games Pakistani players open most often.</p>
+      </div>
+      <div class="game-cats">
+        <div class="gcat">
+          <h3>Card Games <span>— the heart of the app</span></h3>
+          <p>Teen Patti is the most-played game on the platform, with busy tables at every stake level. Rummy and Poker reward skill and patience, Andar Bahar offers a simple 50-50 style bet on every deal, and Dragon Tiger is the fastest card game in the app — one card each side, highest card wins, round over in seconds.</p>
+          <div class="chips"><span class="chip">Teen Patti</span><span class="chip">Rummy</span><span class="chip">Poker</span><span class="chip">Andar Bahar</span><span class="chip">Dragon Tiger</span><span class="chip">Zoo Roulette</span></div>
+        </div>
+        <div class="gcat">
+          <h3>Slots <span>— 90+ machines</span></h3>
+          <p>The slot floor is the biggest single section of the y999 game, with more than 90 machines ranging from classic three-reel spinners to modern video slots with bonus rounds and jackpots. The Fortune series — Fortune Gems, Fortune Tiger and Fortune Rabbit — leads the popularity charts thanks to simple gameplay and frequent small wins.</p>
+          <div class="chips"><span class="chip">Fortune Gems</span><span class="chip">Fortune Tiger</span><span class="chip">Fortune Rabbit</span><span class="chip">Fortune Ox</span><span class="chip">Fortune Mouse</span><span class="chip">Gates of Olympus</span></div>
+        </div>
+        <div class="gcat">
+          <h3>Crash &amp; Arcade <span>— quick, tense rounds</span></h3>
+          <p>Aviator is the star here: a plane takes off, the multiplier climbs, and you decide the exact moment to cash out before it flies away. Fishing games take a different pace — shoot, catch and collect coins in colourful arcade rooms that feel closer to a video game than a casino floor.</p>
+          <div class="chips"><span class="chip">Aviator</span><span class="chip">Crash</span><span class="chip">Fishing War</span><span class="chip">Mega Fishing</span><span class="chip">Mines</span><span class="chip">Plinko</span></div>
+        </div>
+        <div class="gcat">
+          <h3>Cricket Betting <span>— built for Pakistani fans</span></h3>
+          <p>The sportsbook side of the y 999 game focuses on the sport Pakistan actually watches. Bet on PSL, IPL, BPL and international cricket with markets on match winners, top batsmen, total runs and live in-play odds that update ball by ball while the match is running.</p>
+          <div class="chips"><span class="chip">PSL</span><span class="chip">IPL</span><span class="chip">International Matches</span><span class="chip">Live In-Play Odds</span><span class="chip">Football</span></div>
+        </div>
+      </div>
+      <div class="card prose" style="margin-top:14px;">
+        <p>New titles are added to the library regularly, and the home screen sorts games by popularity, so the tables and machines with the most active players are always one tap away. If you are new, start with low-stake Teen Patti tables or the Fortune slots — both are easy to learn, and small bets let you understand the app's flow before you risk anything serious. Experienced players usually head straight for Rummy and Poker, where reading opponents matters as much as the cards you are dealt.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOWNLOAD ================= -->
+  <section class="block" id="download">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="n">05 ·</span> How to Download &amp; Install Y999 Game</h2>
+        <p>The app is not on Google Play, so Android users install it from the official APK file. The whole process takes about two minutes — follow these steps in order.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><h3>Open the official website</h3><p>On your Android phone, you can get the genuine app from <a href="https://y9999.pk/">y999</a> — always use the official source, because fake copies shared on random sites and social media pages can steal deposits or install harmful software.</p></div></div>
+        <div class="step"><div class="num">2</div><div><h3>Tap the download button</h3><p>Press the download button on the site and wait for the APK file to finish downloading. Keep your internet connection stable — an interrupted download can corrupt the file and the install will fail.</p></div></div>
+        <div class="step"><div class="num">3</div><div><h3>Allow installs from your browser</h3><p>Android will ask for permission to install apps from this source. Go to Settings, allow the permission for your browser just this once, then return to the download. This prompt is normal for every APK-installed app.</p></div></div>
+        <div class="step"><div class="num">4</div><div><h3>Install and open the app</h3><p>Tap the downloaded file, press Install, and wait a few seconds. When the y999 game icon appears on your home screen, open it — you are ready to register your account.</p></div></div>
+        <div class="step"><div class="num">5</div><div><h3>Playing on iPhone or iPad</h3><p>There is no iOS app to install. iPhone users open the same official site in Safari or Chrome and play the full platform directly in the mobile browser, with the same account, wallet and game library.</p></div></div>
+      </div>
+      <div class="card prose" style="margin-top:14px;">
+        <p><strong>Safety tip:</strong> never install a version of the app sent through WhatsApp forwards, Telegram channels or unknown file-sharing links. Modded or "unlimited money" copies are a common trap — they either do not pay out at all or quietly harvest the login and payment details you type into them. If the file does not come from the official source, delete it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REGISTER ================= -->
+  <section class="block" id="register">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="n">06 ·</span> How to Register &amp; Log In</h2>
+        <p>Your account is built around your mobile number — the same number you will use for JazzCash or Easypaisa payments, which keeps deposits and withdrawals simple.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><h3>Open the app and tap Register</h3><p>Launch the installed app and choose the register or sign-up option on the first screen.</p></div></div>
+        <div class="step"><div class="num">2</div><div><h3>Enter your mobile number</h3><p>Type the Pakistani mobile number you actively use. Use your own number — withdrawals are only sent to accounts matching your registration details.</p></div></div>
+        <div class="step"><div class="num">3</div><div><h3>Create a strong password</h3><p>Set a password you do not use anywhere else, and never share it with anyone, including people claiming to be support staff. Genuine support will never ask for it.</p></div></div>
+        <div class="step"><div class="num">4</div><div><h3>Verify and log in</h3><p>Complete the verification step if the app asks for one, then log in with your number and password. Your wallet, game history and bonuses are now tied to this account on any device.</p></div></div>
+      </div>
+      <div class="card prose" style="margin-top:14px;">
+        <p>Forgot your password? Use the reset option on the login screen rather than creating a second account — playing on duplicate accounts can get both accounts restricted and any balance stuck. And if you change your mobile number, update your payment details inside the app before requesting a withdrawal, so your money always lands in an account you control.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PAYMENTS ================= -->
+  <section class="block" id="payments">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="n">07 ·</span> Deposits &amp; Withdrawals — JazzCash and Easypaisa</h2>
+        <p>All money moves through Pakistan's two big mobile wallets. No card details, no bank visits — just the JazzCash or Easypaisa account already on your phone.</p>
+      </div>
+      <div class="two-col">
+        <div class="card prose">
+          <h3 style="font-size:21px; margin-bottom:10px;">How to Deposit</h3>
+          <p>Open the wallet or deposit section inside the app, choose JazzCash or Easypaisa, and enter the amount — deposits start from <strong>Rs 100</strong>. The app will show you the account details to send money to. Send the exact amount from your mobile account, then confirm the transaction inside the app with the details it asks for. Deposits usually reflect in your game wallet within a few minutes.</p>
+          <p>Always send money from an account registered in <strong>your own name and number</strong>. Payments sent from a friend's or a shop's account can fail verification, and the deposit may be delayed or returned.</p>
+        </div>
+        <div class="card prose">
+          <h3 style="font-size:21px; margin-bottom:10px;">How to Withdraw</h3>
+          <p>When you are ready to cash out, go to the withdraw section, enter the amount and select the same JazzCash or Easypaisa account you normally use. Double-check the account number before confirming — a single wrong digit sends your winnings to a stranger, and mobile wallet transfers cannot be reversed by the app.</p>
+          <p>Withdrawals are processed after a standard account check, and processing times can vary with volume. If a withdrawal ever seems stuck, check your transaction history in the app first, then contact in-app support with your transaction details ready.</p>
+        </div>
+      </div>
+      <div class="card prose" style="margin-top:14px;">
+        <p><strong>Smart money habit:</strong> decide your deposit budget before you open the app, not while you are playing. Many regular players deposit a fixed weekly amount — for example Rs 500 — and treat it as entertainment spending, exactly like a cinema ticket. When it is gone, the session is over. This single habit is the difference between players who enjoy the y 999 game for months and players who burn out in a week.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BONUS ================= -->
+  <section class="block" id="bonus">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="n">08 ·</span> Bonuses, Promotions &amp; Referrals</h2>
+        <p>Bonuses stretch your balance further — but only if you read how they work before you claim them. Here are the promotion types you will typically find inside the app.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat">
+          <h3>Welcome &amp; Deposit Bonuses</h3>
+          <p>New accounts and regular deposits are often matched with bonus balance or cashback offers. Check the promotions page inside the app for the current offer, its minimum deposit and any wagering conditions attached to it.</p>
+        </div>
+        <div class="feat">
+          <h3>Daily Rewards &amp; Cashback</h3>
+          <p>Regular players can pick up daily login rewards, lucky draws and cashback on losses during promotional periods. Small, steady rewards add up — log in and check the rewards centre even on days you do not plan to play.</p>
+        </div>
+        <div class="feat">
+          <h3>Refer &amp; Earn</h3>
+          <p>Invite friends with your referral link and you can earn commission or bonus rewards when they register and play. Share honestly — tell friends the app involves real-money risk, not just the rewards, so they start with the right expectations.</p>
+        </div>
+      </div>
+      <div class="card prose" style="margin-top:14px;">
+        <p>A word of caution about bonus balance: on almost every real-money platform, bonus money is not the same as cash. It usually has to be played through a certain number of times before it converts into withdrawable balance, and withdrawing early can cancel the bonus. None of this makes bonuses bad — free extra play is free extra play — but read the terms on the promotions page of the y999 game before you count bonus rupees as your own money.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROS CONS + SAFETY ================= -->
+  <section class="block" id="review">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="n">09 ·</span> Honest Review — Pros, Cons &amp; Safety</h2>
+        <p>No earning app is perfect, and any review that only lists positives is an advertisement, not a review. Here is the balanced picture.</p>
+      </div>
+      <div class="two-col">
+        <div class="card pc pros">
+          <h3>What Y999 Does Well</h3>
+          <ul>
+            <li>Huge library — 200+ games with 90+ slots in a single app</li>
+            <li>Very low Rs 100 minimum deposit, friendly for beginners</li>
+            <li>JazzCash and Easypaisa support for both deposits and withdrawals</li>
+            <li>The games Pakistan actually plays: Teen Patti, Rummy, PSL betting</li>
+            <li>Fast, lightweight app that runs well on budget Android phones</li>
+            <li>iPhone users can play in the browser with no install needed</li>
+          </ul>
+        </div>
+        <div class="card pc cons">
+          <h3>What to Watch Out For</h3>
+          <ul>
+            <li>Not on Google Play — you must be careful to install only the official APK</li>
+            <li>Real-money games always carry the risk of losing your deposit</li>
+            <li>Bonus balance comes with wagering conditions before withdrawal</li>
+            <li>No iOS app — iPhone play is browser-only</li>
+            <li>Fast games like Aviator and Dragon Tiger can encourage chasing losses</li>
+          </ul>
+        </div>
+      </div>
+      <div class="warn" style="margin-top:14px;">
+        <h3>18+ · Play Responsibly</h3>
+        <p>The y999 game is strictly for adults aged 18 and over. Real-money gaming is a form of entertainment with real financial risk — winnings are never guaranteed, and past results do not predict future ones. Never play with borrowed money, rent money or funds set aside for essentials. If playing stops being fun, if you find yourself chasing losses or hiding your play from family, stop playing and take a break. Your wellbeing is worth more than any jackpot.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="n">10 ·</span> Y999 Game — Frequently Asked Questions</h2>
+        <p>The questions new Pakistani players ask most often about the app, answered straight.</p>
+      </div>
+      <details class="faq">
+        <summary>What is the Y999 game?</summary>
+        <div class="a"><p>It is a real-money gaming app for Pakistani players with more than 200 games — Teen Patti, Rummy, Poker, Andar Bahar, Dragon Tiger, 90+ slots, the Aviator crash game, fishing games and cricket betting — all played with Pakistani rupees through JazzCash and Easypaisa.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Is the y 999 game available on Google Play?</summary>
+        <div class="a"><p>No. Because it involves real-money play, the app is not listed on Google Play. Android users install it from the official APK file, and iPhone users play through their mobile browser without installing anything.</p></div>
+      </details>
+      <details class="faq">
+        <summary>What is the minimum deposit on Y999?</summary>
+        <div class="a"><p>Deposits start from Rs 100, paid through JazzCash or Easypaisa. Starting small is the smartest way to learn the app before deciding whether to play with larger amounts.</p></div>
+      </details>
+      <details class="faq">
+        <summary>How do I withdraw my winnings?</summary>
+        <div class="a"><p>Open the withdraw section in the app, enter the amount, and choose your JazzCash or Easypaisa account. Make sure the account is in your own name and the number is correct — mobile wallet transfers cannot be reversed once sent.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Which games pay the most on the y999 game?</summary>
+        <div class="a"><p>There is no single "best paying" game. Skill-based games like Rummy and Poker reward experienced players, while slots and Aviator are pure chance with occasional large multipliers. Every game carries risk, and no game guarantees a profit.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Can I play Y999 on my iPhone?</summary>
+        <div class="a"><p>Yes. There is no iOS app to download, but the full platform — same account, wallet and games — works in the Safari or Chrome browser on iPhone and iPad.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Is Y999 safe to use?</summary>
+        <div class="a"><p>The app itself ties accounts to your mobile number and only pays withdrawals to accounts in your name. Your biggest safety job is installing only the official APK — fake copies from forwards and random sites are the main scam risk — and using a unique password you never share.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Who can play the Y999 game?</summary>
+        <div class="a"><p>Only adults aged 18 or older. Real-money gaming involves financial risk, so play only with money you can afford to lose and treat the app as entertainment, not income.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ================= CODE ================= -->
+  <div class="code-sec" id="code">
+    <div class="wrap">
+      <h2>Get This Page's Code</h2>
+      <p>This whole homepage — design, content and styling — is a single self-contained HTML file. Copy the complete code or download it as a file, then upload it wherever you want to host it.</p>
+      <div class="code-actions">
+        <button class="btn btn-green" id="copyBtn" type="button">Copy Full Code</button>
+        <button class="btn btn-ghost" id="dlBtn" type="button">Download Code (.html)</button>
+      </div>
+      <p class="code-status" id="codeStatus" role="status"></p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <p><strong style="color:var(--mint);">Y999 Game</strong> — an independent guide to the y999 game app for Pakistani players: games, download steps, payments and safety.</p>
+      <p>18+ only. Real-money gaming involves financial risk. Play responsibly — never gamble with money you cannot afford to lose.</p>
+    </div>
+  </footer>
+
+</main>
+<script>
+  (function(){
+    var status = document.getElementById('codeStatus');
+    function pageCode(){
+      return '<!doctype html>\n' + document.documentElement.outerHTML;
+    }
+    document.getElementById('copyBtn').addEventListener('click', function(){
+      var code = pageCode();
+      function done(){ status.textContent = 'Full code copied — ' + code.length.toLocaleString() + ' characters. Paste it into any .html file.'; }
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(code).then(done, function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = code;
+        ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(e){ status.textContent = 'Copy failed in this browser — use the Download button instead.'; }
+        document.body.removeChild(ta);
+      }
+    });
+    document.getElementById('dlBtn').addEventListener('click', function(){
+      var blob = new Blob([pageCode()], {type:'text/html'});
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url; a.download = 'y999-game.html';
+      document.body.appendChild(a); a.click();
+      document.body.removeChild(a);
+      setTimeout(function(){ URL.revokeObjectURL(url); }, 2000);
+      status.textContent = 'Downloading y999-game.html — the complete single-file code of this page.';
+    });
+  })();
+</script>
+</body>
+</html>
